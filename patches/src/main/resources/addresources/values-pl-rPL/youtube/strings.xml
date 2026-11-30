@@ -1230,7 +1230,7 @@ Aby przejść do ustawień, włącz przycisk w menu: Ogólne → Pasek narzędzi
   <string name="morphe_shorts_player_screen_title">Odtwarzacz Shorts</string>
   <string name="morphe_shorts_player_screen_summary">Zdecyduj, które elementy będą wyświetlane w odtwarzaczu Shorts</string>
   <string name="morphe_disable_shorts_double_tap_to_like_title">Wyłącz polubienie podwójnym dotknięciem</string>
-  <string name="morphe_disable_shorts_horizontal_swiping_title">Wyłącz poziome przesuwanie</string>
+  <string name="morphe_disable_shorts_horizontal_swiping_title">Wyłącz przesuwanie w poziomie</string>
   <string name="morphe_hide_shorts_ai_button_title">Ukryj przycisk AI</string>
   <string name="morphe_hide_shorts_auto_dubbed_label_title">Ukryj etykietę \"Z dubbingiem automatycznym\"</string>
   <string name="morphe_hide_shorts_effect_button_title">Ukryj przycisk Efekt</string>
@@ -2074,7 +2074,7 @@ Odtwarzanie filmu z użyciem AV1 może powodować zacinanie się lub gubienie kl
   <string name="morphe_ghost_play_external_links_open_ghost_hint">Nie wpływa na historię oglądania ani rekomendacje</string>
   <string name="morphe_ghost_play_external_links_open_normally_hint">Zapisywane w historii oglądania jak zwykle</string>
   <string name="morphe_ghost_play_external_links_remember">Zapamiętaj mój wybór</string>
-  <string name="morphe_ghost_play_external_links_remembered_toast">Zapisano. Możesz to zmienić w ustawieniach trybu Ghost</string>
+  <string name="morphe_ghost_play_external_links_remembered_toast">Zapisano. Możesz to zmienić w ustawieniach trybu ducha</string>
   <string name="morphe_ghost_play_external_links_no_details">Nie udało się wczytać szczegółów filmu</string>
   <string name="morphe_ghost_play_manage_channels_title">Automatyczny tryb ducha dla kanałów</string>
   <string name="morphe_ghost_play_manage_channels_summary">Wyszukuj, dodawaj, przeglądaj i zarządzaj kanałami, które zawsze odtwarzają się w trybie ducha</string>

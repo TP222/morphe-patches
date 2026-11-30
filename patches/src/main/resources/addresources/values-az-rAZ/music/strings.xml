@@ -769,6 +769,7 @@ Birinci sütun söz, ikincisi isə onun oxunuşudur; əlavə sütunlar və səhi
   <string name="morphe_music_lyrics_mediasession_summary">Cari sətri kilid ekranında, Android Auto-da və Bluetooth-da göstərir</string>
   <string name="morphe_music_lyrics_miniplayer_title">Kiçik Səsləndirici Sözlərini Göstər</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Cari sətri kiçik oynadıcıda göstərir, trek altyazıya keçirilir</string>
+  <string name="morphe_music_lyrics_player_live_gap_interlude_2">İnstrumental fasilə</string>
   <string name="morphe_music_lyrics_mini_track_format_title">Mahnı başlığı/ifaçı formatı</string>
   <string name="morphe_music_lyrics_mini_track_format_summary">Kiçik oynadıcı və MediaSession-da sözlərlə göstərilən trekin formatı. {t} başlıq, {a} ifaçı, {v} isə sözlər mənbəyi tərəfindən təqdim edildikdə məsələn, Akustik kimi versiyadır. İki qoşa nöqtə arasındakı mətn yalnız içindəki hər bir dəyişənin dəyəri olduqda göstərilir; sadə qoşa nöqtə üçün \\: yazın. Hər bir sətir növbə ilə göstərilir, sözlər dəyişdikcə növbətiyə keçir</string>
   <string name="morphe_music_lyrics_mini_encapsulation_title">Mahnı sözləri sətir formatı</string>

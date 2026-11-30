@@ -279,9 +279,9 @@ Pour utiliser une ancienne version, vous devez &lt;b&gt;désinstaller&lt;/b&gt; 
   <string name="morphe_miscellaneous_screen_summary">À propos, langue, liens, partage et débogage</string>
   <string name="morphe_about_summary">Version de patch et liens officiels</string>
   <string name="morphe_share_link_domain_title">Domaine du lien de partage</string>
-  <string name="morphe_share_link_domain_summary">Domaine utilisé pour les liens partagés. Les domaines compatibles avec l\'intégration affichent un aperçu dans les applications de chat telles que Discord, et les liens de partage courts sont remplacés par le lien complet</string>
-  <string name="morphe_share_link_domain_entry_custom">Personnalisée</string>
-  <string name="morphe_share_link_custom_domain_title">Domaine personnalisé du lien de partage</string>
+  <string name="morphe_share_link_domain_summary">Domaine utilisé pour les liens partagés. Les domaines compatibles avec l\'intégration affichent un aperçu dans les applications de messagerie comme Discord, et les liens de partage courts sont remplacés par le lien complet</string>
+  <string name="morphe_share_link_domain_entry_custom">Personnalisé</string>
+  <string name="morphe_share_link_custom_domain_title">Domaine personnalisé pour les liens de partage</string>
   <string name="morphe_share_link_custom_domain_summary">Un domaine tel que example.com</string>
   <string name="morphe_share_post_content_title">Partager le contenu du post</string>
   <string name="morphe_share_post_content_summary">Les raccourcis de l\'application et \'Partager via…\' du menu \'Partager\' envoient l\'image, la vidéo ou le texte d\'un post plutôt que son lien. \'Copier le lien\' continue de copier le lien</string>
